@@ -1,0 +1,30 @@
+#ifndef __WND_JOBCHANGE___EX_
+#define __WND_JOBCHANGE___EX_
+
+#ifdef __FASTJOBCHANGE
+class CWndJobChangeEx : public CWndNeuz
+{
+public:
+	CWndJobChangeEx();
+	~CWndJobChangeEx();
+	virtual HRESULT RestoreDeviceObjects();
+	virtual HRESULT InvalidateDeviceObjects();
+	virtual HRESULT DeleteDeviceObjects();
+
+public:
+	virtual BOOL Initialize(CWndBase* pWndParent = NULL, DWORD nType = MB_OK);
+	virtual BOOL OnChildNotify(UINT message, UINT nID, LRESULT* pLResult);
+	virtual void OnDraw(C2DRender* p2DRender);
+	virtual	void OnInitialUpdate();
+	virtual BOOL OnCommand(UINT nID, DWORD dwMessage, CWndBase* pWndBase);
+
+private:
+	int newJob;
+	int nJobMin;
+	int nJobMax;
+	int nCurJob;
+	int nNewLv;
+	bool bInitialized;
+};
+#endif
+#endif

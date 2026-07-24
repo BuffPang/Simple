@@ -1,0 +1,12 @@
+AnarchySkills
+{
+	1 "Haste of the Powerful" 10 1800000 11 15 0 0 "Speed +15%" "Icon_Anarchy1.png" 0
+	2 "Enchanted Strength" 1000000000 1800000 10003 25 0 0 "All stats +25" "Icon_Anarchy2.png" 0
+	3 "Bountiful Treasure" 1 1800000 0 0 0 0 "Item Drop Rate +10%" "Icon_Anarchy3.png" 0
+	4 "Boost of the Mentor" 1 1800000 0 0 0 0 "Experience +15%" "Icon_Anarchy4.png" 0
+	5 "Hand of Midas" 1 1800000 0 0 0 0 "Penya Drop +20%" "Icon_Anarchy5.png" 0
+	6 "Time Warp" 1 1800000 0 0 0 0 "All dungeon cooldowns are reduced by 20% while this is active" "Icon_Anarchy6.png" 0
+	7 "Divine Loot" 1 1800000 0 0 0 0 "Increased Drop Rate of Materials +10%" "Icon_Anarchy7.png" 0
+	8 "Gifted Extractor" 1 1800000 0 0 0 0 "Decreased Collecting Time +20%	" "Icon_Anarchy8.png" 0
+	9 "Powerful Bond" 1 1800000 0 0 0 0 "Increased Pet Experience +15%" "Icon_Anarchy9.png" 0
+}

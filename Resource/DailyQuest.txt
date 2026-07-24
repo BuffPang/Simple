@@ -1,0 +1,465 @@
+Settings
+{
+	ResetTime 12 00
+	QuestAmount	1
+	QuestPremiumAdd	0
+}
+
+DailyQuests
+{
+	1
+	{
+		Name "Aibatt Hunter"
+		Desc "Kill 150 regular Aibatts!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_AIBATT2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	2
+	{
+		Name "Bang Hunter"
+		Desc "Kill 150 regular Bangs!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_BANG1
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	3
+	{
+		Name "Giggle Box Hunter"
+		Desc "Kill 200 regular Giggle Boxes!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_GIGGLEBOX2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	4
+	{
+		Name "Cardpuppet Hunter"
+		Desc "Kill 200 regular Cardpuppets!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_CARDPUPPET2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	5
+	{
+		Name "Steam Walker Hunter"
+		Desc "Kill 200 regular Steam Walkers!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_STEAMWALKER2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	6
+	{
+		Name "Driller Hunter"
+		Desc "Kill 200 regular Drillers!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_DRILLER2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	7
+	{
+		Name "Elderguard Hunter"
+		Desc "Kill 200 regular Elderguards!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_ELDERGUARD2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	8
+	{
+		Name "Garbagepinder Hunter"
+		Desc "Kill 200 regular Garbagepinders!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_GARBAGEPIDER2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	9
+	{
+		Name "Crane Machinery Hunter"
+		Desc "Kill 200 regular Crane Machineries!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_CRANEMACHINERY2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	10
+	{
+		Name "Mushpoie Hunter"
+		Desc "Kill 200 regular Crane Mushpoies!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_MUSHPOIE2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	11
+	{
+		Name "Luia Hunter"
+		Desc "Kill 200 regular Luias!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_LUIA2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	12
+	{
+		Name "Glaphan Hunter"
+		Desc "Kill 200 regular Glaphans!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_GLAPHAN2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	13
+	{
+		Name "Popcrank Hunter"
+		Desc "Kill 200 Knight Popcranks!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_POPCRANK2
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	14
+	{
+		Name "Yetti Hunter"
+		Desc "Kill 200 Yettis!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_NPC_YETI01
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	15
+	{
+		Name "Augu Hunter"
+		Desc "Kill 200 Augus!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_NPC_AUGOO01
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	16
+	{
+		Name "Mammoth Hunter"
+		Desc "Kill 200 Mammoths!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_NPC_MAMMOTH01
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	17
+	{
+		Name "Blackweb Shade"
+		Desc "Kill 150 Blackweb Shades!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_TUTTLEASSASSIN01
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	18
+	{
+		Name "Dark Guardian Terrapin Hunter"
+		Desc "Kill 200 Dark Guardian Terrapins!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_TURTLEGUARDER
+		RequirementAmount	200
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 7
+		RewardFlag 0 //bind or not
+	}
+	19
+	{
+		Name "Peakyturtle Hunter"
+		Desc "Kill 150  Regular Peakyturtles!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_PEAKYTURTLE2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	20
+	{
+		Name "Lawolf Hunter"
+		Desc "Kill 150 Normal Lawolfs!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_LAWOLF2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	21
+	{
+		Name "Wagsaac Hunter"
+		Desc "Kill 150 Normal Wagsaacs!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_WAGSAAC2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	22
+	{
+		Name "Mr Pumpkin Hunter"
+		Desc "Kill 150 Normal Mr Pumpkins!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_MRPUMPKIN2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	23
+	{
+		Name "Red Mantis B Hunter"
+		Desc "Kill 150 Red Mantis Bs!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_REDMANTIS2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	24
+	{
+		Name "Rock Muscle Hunter"
+		Desc "Kill 150 Normal Rock Muscle!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_ROCKMUSCLE2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	25
+	{
+		Name "Dumb Bull Hunter"
+		Desc "Kill 150 Normal Dumb Bull!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_DUMBBULL2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	26
+	{
+		Name "Tombstone Bearer Hunter"
+		Desc "Kill 150 Normal Tombstone Bearers!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_TOMBSTONEBEARER2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	27
+	{
+		Name "Wheelem Hunter"
+		Desc "Kill 150 Normal Wheelems!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_WHEELEM2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	28
+	{
+		Name "Nutty Wheel Hunter"
+		Desc "Kill 150 Normal Nutty Wheels!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_NUTTYWHEEL2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	29
+	{
+		Name "Volt Hunter"
+		Desc "Kill 150 Normal Volts!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_VOLT2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	30
+	{
+		Name "Steel Knight Hunter"
+		Desc "Kill 150 Normal Steel Knights!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_STEELKNIGHT2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	31
+	{
+		Name "Risem Hunter"
+		Desc "Kill 150 Normal Risems!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_RISEM2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 5
+		RewardFlag 0 //bind or not
+	}
+	32
+	{
+		Name "Greemong Hunter"
+		Desc "Kill 150 Normal Greemongs!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_GREEMONG2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	33
+	{
+		Name "Carrierbomb Hunter"
+		Desc "Kill 150 Normal Carrierbombs!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_CARRIERBOMB2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	34
+	{
+		Name "Antiquery Hunter"
+		Desc "Kill 150 Normal Antiquerys!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_ANTIQUERY2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 6
+		RewardFlag 0 //bind or not
+	}
+	35
+	{
+		Name "Kern Hunter"
+		Desc "Kill 150 Normal Kerns!"
+		
+		Task QUEST_TYPE_MONSTER_KILL_TYPE
+		Requirement MI_KERN2
+		RequirementAmount	150
+		
+		RewardId II_SYS_SYS_EVE_HUNTERZOMBIETOKEN
+		RewardAmount 7
+		RewardFlag 0 //bind or not
+	}
+}
